@@ -1,0 +1,20 @@
+{
+  "name": "lorem_text",
+  "package": "lorem-text",
+  "version": "1.0.0",
+  "title": "مكتبة lorem_text — مكتبة lorem_text للغة APL للغة APL",
+  "description": "مكتبة lorem_text للغة APL. كلمات عربية للغة APL تلف حزمة lorem_text.",
+  "entry": "lorem_text_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lorem-text"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lorem_text"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lorem_text"
+}
